@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://www.orbitxmdm.com">
-    <img src="./banner.png" alt="OrbitX MDM: every device in your fleet, in one orbit." width="100%">
+    <img src="../banner.png" alt="OrbitX MDM: every device in your fleet, in one orbit." width="100%">
   </a>
 </p>
 
